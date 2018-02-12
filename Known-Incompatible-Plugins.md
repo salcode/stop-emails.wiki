@@ -1,0 +1,5 @@
+Stop Emails works by overriding the WordPress mail functionality.  If another plugin further overrides this functionality, this can result in a situation where emails are **not** stopped.
+
+## Plugins Reported to be Incompatible
+
+- [Mailgun for WordPress](https://wordpress.org/plugins/mailgun/) See Issue [#14](https://github.com/salcode/stop-emails/issues/14)
