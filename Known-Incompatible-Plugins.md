@@ -3,5 +3,6 @@ Stop Emails works by overriding the WordPress mail functionality.  If another pl
 ## Plugins Reported to be Incompatible
 
 - [Mailgun for WordPress](https://wordpress.org/plugins/mailgun/) See Issue [#14](https://github.com/salcode/stop-emails/issues/14)
+- [SendGrid](https://wordpress.org/plugins/sendgrid-email-delivery-simplified/) See [Does not work with Sendgrid Plugin](https://wordpress.org/support/topic/does-not-work-with-sendgrid-plugin/)
 - [SparkPost](https://wordpress.org/plugins/sparkpost/) See Issue [#14](https://github.com/salcode/stop-emails/issues/14#issuecomment-367509187)
 - [wpMandrill](https://wordpress.org/plugins/wpmandrill/)
